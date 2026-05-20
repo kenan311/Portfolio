@@ -1,0 +1,22 @@
+<svg width="1200" height="820" viewBox="0 0 1200 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="820" fill="#090A0E"/>
+  <rect x="72" y="70" width="1056" height="680" rx="42" fill="url(#paint0_linear)" opacity="0.94"/>
+  <circle cx="948" cy="190" r="112" fill="#45F0C2" opacity="0.22"/>
+  <circle cx="251" cy="604" r="176" fill="#FF6F61" opacity="0.18"/>
+  <rect x="154" y="145" width="324" height="324" rx="34" fill="#F8C35B"/>
+  <rect x="516" y="145" width="530" height="76" rx="20" fill="white" fill-opacity="0.86"/>
+  <rect x="516" y="255" width="430" height="28" rx="14" fill="white" fill-opacity="0.52"/>
+  <rect x="516" y="310" width="500" height="28" rx="14" fill="white" fill-opacity="0.32"/>
+  <rect x="516" y="508" width="148" height="148" rx="32" fill="#45F0C2"/>
+  <rect x="696" y="508" width="148" height="148" rx="32" fill="#72A7FF"/>
+  <rect x="876" y="508" width="148" height="148" rx="32" fill="#FF6F61"/>
+  <path d="M220 296C250 236 306 218 370 244C336 254 310 281 290 326C270 371 239 398 197 407C201 371 207 330 220 296Z" fill="#090A0E"/>
+  <text x="154" y="704" fill="white" fill-opacity="0.84" font-family="Arial, sans-serif" font-size="42" font-weight="700">Brand Identity Placeholder</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="99" y1="104" x2="1108" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151824"/>
+      <stop offset="0.52" stop-color="#11131A"/>
+      <stop offset="1" stop-color="#0B0C10"/>
+    </linearGradient>
+  </defs>
+</svg>

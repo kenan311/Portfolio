@@ -1,0 +1,24 @@
+<svg width="1200" height="820" viewBox="0 0 1200 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="820" fill="#050507"/>
+  <rect x="72" y="74" width="1056" height="672" rx="38" fill="#0F1118"/>
+  <rect x="118" y="126" width="206" height="568" rx="28" fill="#171A24"/>
+  <rect x="370" y="126" width="712" height="174" rx="30" fill="url(#paint0_linear)"/>
+  <rect x="370" y="340" width="332" height="354" rx="30" fill="#171A24"/>
+  <rect x="746" y="340" width="336" height="354" rx="30" fill="#171A24"/>
+  <rect x="158" y="174" width="106" height="18" rx="9" fill="#45F0C2"/>
+  <rect x="158" y="238" width="126" height="16" rx="8" fill="white" fill-opacity="0.4"/>
+  <rect x="158" y="292" width="96" height="16" rx="8" fill="white" fill-opacity="0.24"/>
+  <rect x="158" y="346" width="132" height="16" rx="8" fill="white" fill-opacity="0.24"/>
+  <path d="M430 613C471 526 531 487 609 493C650 496 684 508 713 528" stroke="#45F0C2" stroke-width="20" stroke-linecap="round"/>
+  <path d="M805 608L846 520L900 572L954 459L1034 610" stroke="#F8C35B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="430" y="180" width="310" height="26" rx="13" fill="white" fill-opacity="0.82"/>
+  <rect x="430" y="232" width="480" height="20" rx="10" fill="white" fill-opacity="0.36"/>
+  <text x="430" y="666" fill="white" fill-opacity="0.8" font-family="Arial, sans-serif" font-size="40" font-weight="700">UI/UX Case Study Placeholder</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="370" y1="126" x2="1082" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72A7FF" stop-opacity="0.86"/>
+      <stop offset="0.52" stop-color="#45F0C2" stop-opacity="0.54"/>
+      <stop offset="1" stop-color="#FF6F61" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+</svg>

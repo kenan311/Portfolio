@@ -1,0 +1,6 @@
+Place your CV PDFs in this public folder using these exact filenames:
+
+KENAN-KADRIU-DEV.pdf
+KENAN-KADRIU-DESIGN.pdf
+
+The site already links to /KENAN-KADRIU-DEV.pdf and /KENAN-KADRIU-DESIGN.pdf.
